@@ -60,7 +60,7 @@ if (navigator.mediaDevices.getUserMedia) {
 
       clipContainer.classList.add("clip");
       audio.setAttribute("controls", "");
-      deleteButton.textContent = "Delete";
+      deleteButton.textContent = "Let Go";
       deleteButton.className = "delete";
 
       if (clipName === null) {
