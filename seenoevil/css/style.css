@@ -1,0 +1,98 @@
+/* colors */
+:root{
+    --bg: #ab6d61;
+    --text: #681515;
+    --acc-1: #e1dcd7;
+    --acc-2: #bfb5af;
+    --acc-3: #dc1716;
+}
+
+/* CSS resets */
+*,
+*::before
+*::after{
+    box-sizing: border-box;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+img{
+    display: block;
+    max-width: 100%;
+}
+/* accessibilityyyyy */
+html {
+    font-size: 100;
+    scroll-behavior: smooth;
+}
+
+/* general */
+
+body{
+    background-color: var(--bg);
+    color: var(--text);
+    position: relative;
+    padding: 0;
+}
+
+header{
+    background-color: var(--text);
+    padding: 2rem 3rem;
+    display: flex;
+    justify-content: flex-end;
+    gap: 4rem;
+}
+
+header a{
+    text-decoration: none;
+    color: var(--acc-1);
+}
+
+header a:hover{
+    color: var(--acc-3);
+    cursor: pointer;
+    transition: ease 0.5s;
+}
+
+
+.flexed{
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 5%;
+    gap: 1rem;
+}
+
+main{
+    display: flex;
+    justify-content: center;
+}
+
+footer{
+    display: flex;
+    justify-content: center;
+    position: fixed;
+    bottom: 0;
+    left: 50%;
+}
+
+#erase-butt{
+    background-color: var(--acc-1);
+    color: var(--text);
+    height: 23px;
+    width: 50px;
+    border-radius: 1rem;
+    border-color: var(--text);
+}
+
+#erase-butt:hover{
+    background-color: var(--acc-3);
+    color: var(--acc-1);
+    border-color: var(--acc-1);
+    transition: ease 1s;
+}
